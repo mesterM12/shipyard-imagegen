@@ -56,18 +56,14 @@ Requires Node.js 22 or newer. Each [GitHub release](https://github.com/mesterM12
 
 ### With mise
 
-Add the release tarball to your global mise config (`~/.config/mise/config.toml`). The value is the tarball's SHA-256, from the release's `shipyard-imagegen-1.0.0.tgz.sha256` file:
+Add the release tarball to your global mise config (`~/.config/mise/config.toml`). The value is the tarball's SHA-256, the same as in the release's `shipyard-imagegen-1.0.0.tgz.sha256` file, and it's what `mise ls` shows as the version:
 
 ```toml
 [tools]
-"npm:https://github.com/mesterM12/shipyard-imagegen/releases/download/v1.0.0/shipyard-imagegen-1.0.0.tgz" = "<sha256>"
+"npm:https://github.com/mesterM12/shipyard-imagegen/releases/download/v1.0.0/shipyard-imagegen-1.0.0.tgz" = "1ceb7c4f9fdf77332610701996066e13e93eb5f73798f1658f78ca7ff48c5d5a"
 ```
 
-Then run `mise install` and check it with `shipyard-imagegen --help`. To try it once without changing your config:
-
-```sh
-mise exec "npm:https://github.com/mesterM12/shipyard-imagegen/releases/download/v1.0.0/shipyard-imagegen-1.0.0.tgz@<sha256>" -- shipyard-imagegen --help
-```
+Then run `mise install` and check it with `shipyard-imagegen --help`. To try it without touching your global config, put the same `[tools]` entry in a `mise.toml` in a scratch directory, then run `mise trust && mise install && mise exec -- shipyard-imagegen --help` there.
 
 ### With pnpm
 
@@ -189,7 +185,7 @@ ln -s "$skill" ~/.agents/skills/shipyard-imagegen   # shared Agent Skills locati
 ln -s "$skill" ~/.claude/skills/shipyard-imagegen   # Claude Code
 ```
 
-From a global pnpm install, link `"$(pnpm root -g)/shipyard-imagegen/skills/shipyard-imagegen"` instead. With mise, the package is inside the tool's install directory (`mise where "npm:https://github.com/mesterM12/shipyard-imagegen/releases/download/v1.0.0/shipyard-imagegen-1.0.0.tgz"`); that path changes with each version, so prefer linking a checkout. Installing the skill doesn't configure the gateway or key.
+From a global pnpm install, link `"$(pnpm root -g)/shipyard-imagegen/skills/shipyard-imagegen"` instead. With mise, the skill is at `"$(mise where "npm:https://github.com/mesterM12/shipyard-imagegen/releases/download/v1.0.0/shipyard-imagegen-1.0.0.tgz")/node_modules/shipyard-imagegen/skills/shipyard-imagegen"`; that path changes with each version, so relink after upgrading or link a checkout instead. Installing the skill doesn't configure the gateway or key.
 
 [`evals/evals.json`](evals/evals.json) holds example prompts and expected agent behavior for evaluating the skill.
 
