@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="846" height="572" viewBox="0 0 846 572" role="img" aria-label="Terminal: shipyard-imagegen --help">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; white-space: pre; }
+    .p { fill: #5eead4; font-weight: 700; } .c { fill: #f8fafc; font-weight: 600; } .o { fill: #cbd5e1; } .e { fill: #fca5a5; }
+  </style>
+  <rect width="846" height="572" rx="10" fill="#0f172a"/>
+  <rect x="0.5" y="0.5" width="845" height="571" rx="10" fill="none" stroke="#334155"/>
+  <circle cx="22" cy="20" r="6" fill="#f87171"/><circle cx="42" cy="20" r="6" fill="#fbbf24"/><circle cx="62" cy="20" r="6" fill="#34d399"/>
+  <text x="423" y="25" text-anchor="middle" style="fill:#64748b;font-size:12px">shipyard-imagegen — help</text>
+  <text x="20" y="66"><tspan class="p">$ </tspan><tspan class="c">shipyard-imagegen --help</tspan></text>
+  <text x="20" y="86" class="o">shipyard-imagegen &lt;generate|edit&gt; --model ID --prompt TEXT --out FILE [options]</text>
+  <text x="20" y="106" class="o">shipyard-imagegen models [--filter TEXT] [--ids]</text>
+  <text x="20" y="126" class="o"></text>
+  <text x="20" y="146" class="o">Generate or edit images through Shipyard using an explicitly selected model.</text>
+  <text x="20" y="166" class="o">  --filter TEXT         Case-insensitive model ID substring (models only)</text>
+  <text x="20" y="186" class="o">  --ids                 Print one model ID per line (models only)</text>
+  <text x="20" y="206" class="o">  --model ID            Required model ID; use models to discover live availability</text>
+  <text x="20" y="226" class="o">  --prompt-file FILE    Read prompt from UTF-8 file instead of --prompt</text>
+  <text x="20" y="246" class="o">  --image FILE          Edit target/reference; repeat for multiple images (edit only)</text>
+  <text x="20" y="266" class="o">  --mask FILE           Optional PNG mask (edit only; transparent areas are edited)</text>
+  <text x="20" y="286" class="o">  --size SIZE           auto, 1024x1024, 1536x1024, 1024x1536 (default: auto)</text>
+  <text x="20" y="306" class="o">  --quality QUALITY     auto, low, medium, high (default: auto)</text>
+  <text x="20" y="326" class="o">  --format FORMAT       png, jpeg, webp (default: inferred from --out)</text>
+  <text x="20" y="346" class="o">  --background VALUE    auto, opaque, transparent (optional; provider-dependent)</text>
+  <text x="20" y="366" class="o">  --timeout SECONDS     Request timeout (default: 300)</text>
+  <text x="20" y="386" class="o">  --force               Replace an existing output (default: refuse)</text>
+  <text x="20" y="406" class="o">  --dry-run             Print request summary without authentication/network/output</text>
+  <text x="20" y="426" class="o">  --help                Show help</text>
+  <text x="20" y="446" class="o"></text>
+  <text x="20" y="466" class="o">Gateway: SHIPYARD_AI_BASE_URL or ~/.config/shipyard-ai/base-url</text>
+  <text x="20" y="486" class="o">  (an OpenAI-compatible origin such as https://gateway.example.com; a trailing /v1 is accepted).</text>
+  <text x="20" y="506" class="o">Auth: SHIPYARD_AI_API_KEY or ~/.config/shipyard-ai/api-key.</text>
+  <text x="20" y="526" class="o">No automatic retries (avoid duplicate charges).</text>
+  <text x="20" y="546" class="o">Success prints JSON with the absolute output path. One image per invocation.</text>
+</svg>

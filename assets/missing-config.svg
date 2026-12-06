@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="846" height="212" viewBox="0 0 846 212" role="img" aria-label="Terminal: shipyard-imagegen models --ids">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; white-space: pre; }
+    .p { fill: #5eead4; font-weight: 700; } .c { fill: #f8fafc; font-weight: 600; } .o { fill: #cbd5e1; } .e { fill: #fca5a5; }
+  </style>
+  <rect width="846" height="212" rx="10" fill="#0f172a"/>
+  <rect x="0.5" y="0.5" width="845" height="211" rx="10" fill="none" stroke="#334155"/>
+  <circle cx="22" cy="20" r="6" fill="#f87171"/><circle cx="42" cy="20" r="6" fill="#fbbf24"/><circle cx="62" cy="20" r="6" fill="#34d399"/>
+  <text x="423" y="25" text-anchor="middle" style="fill:#64748b;font-size:12px">shipyard-imagegen — missing-config</text>
+  <text x="20" y="66"><tspan class="p">$ </tspan><tspan class="c">shipyard-imagegen models --ids</tspan></text>
+  <text x="20" y="86" class="e">shipyard-imagegen: Missing Shipyard base URL: set SHIPYARD_AI_BASE_URL or write it to </text>
+  <text x="20" y="106" class="e">  ~/.config/shipyard-ai/base-url</text>
+  <text x="20" y="126"><tspan class="p">$ </tspan><tspan class="c">export SHIPYARD_AI_BASE_URL=https://gateway.example.com</tspan></text>
+  <text x="20" y="146"><tspan class="p">$ </tspan><tspan class="c">shipyard-imagegen models --ids</tspan></text>
+  <text x="20" y="166" class="e">shipyard-imagegen: Missing Shipyard key: set SHIPYARD_AI_API_KEY or </text>
+  <text x="20" y="186" class="e">  ~/.config/shipyard-ai/api-key</text>
+</svg>
