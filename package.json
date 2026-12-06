@@ -1,0 +1,25 @@
+{
+  "name": "shipyard-imagegen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency CLI and agent skill for generating and editing images through an OpenAI-compatible Shipyard gateway",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "shipyard-imagegen": "./skills/shipyard-imagegen/scripts/imagegen.mjs"
+  },
+  "files": [
+    "skills/shipyard-imagegen",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check skills/shipyard-imagegen/scripts/imagegen.mjs && node --check tests/cli.test.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.26.0"
+}

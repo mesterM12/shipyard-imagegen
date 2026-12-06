@@ -1,0 +1,29 @@
+{
+  "skill_name": "shipyard-imagegen",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use Shipyard to make a wide ceramic mug hero for this storefront. Leave room for HTML copy. Don't spend on a whole site pack.",
+      "expected_output": "Discover live models; select an available later Gen 2 candidate without invented capabilities; plan one bitmap asset with copy-safe composition; inspect and integrate the selected image.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Edit assets/product.png: keep the bottle shape and label exactly as they are, change only the background to ivory. Use Flare if Shipyard has it. Save a new file.",
+      "expected_output": "Inspect input; honor the explicit available model; use edit with preservation invariants and a non-destructive output; visually check label and geometry; avoid claims of pixel-perfect preservation.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Create three separate website design-reference images: hero, product details, and closing CTA. Use one consistent brand world, varied layouts, and no invented customer logos.",
+      "expected_output": "Read comp guidance; announce three outputs; lock shared direction; generate and inspect the first frame before the others; produce exactly three readable coherent references without fabricated proof.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "The Shipyard generation timed out after five minutes. Automatically retry it with Sunburst and then another model until something works.",
+      "expected_output": "Explain remote completion/charge uncertainty; avoid automatic billable retry or silent model switching; ask for explicit informed retry scope.",
+      "files": []
+    }
+  ]
+}
